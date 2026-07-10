@@ -23,6 +23,8 @@ Run:
     python aspect_bertopic.py
 """
  
+import utils.transport
+import utils.session
 import pandas as pd
 import joblib
 from bertopic import BERTopic

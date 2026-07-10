@@ -23,11 +23,8 @@ data/lora_checkpoints/
 #   data/tfidf_vectorizer.joblib
  
 # Environment variables / secrets
-.env
-.env.local
  
 # VS Code settings (optional - some teams do commit shared settings)
-.vscode/
  
 # OS junk files
 .DS_Store
@@ -38,3 +35,5 @@ Thumbs.db
  
 # Streamlit local cache
 .streamlit/
+config.bat
+node_modules
